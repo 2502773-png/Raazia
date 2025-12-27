@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raazia - Biomedical Engineering Portfolio</title>
+    <style>
+        /* --- CSS STYLES (Design) --- */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #004d40; /* Dark Teal */
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* General Layout */
+        .container {
+            width: 80%;
+            margin: auto;
+            max-width: 1100px;
+            padding: 20px;
+        }
+
+        section {
+            padding: 50px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        h2 {
+            color: #00796b;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        /* Two Column Layout (Text + Image) */
+        .row {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap; /* Allows stacking on mobile */
+        }
+
+        .col {
+            flex: 1;
+        }
+
+        /* Images */
+        img {
+            max-width: 100%;
+            border-radius: 10px; /* Rounded corners */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Soft shadow */
+        }
+
+        /* Interests Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-left: 5px solid #00796b;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        .card a {
+            color: #00796b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Project Section */
+        .project-box {
+            background-color: #e0f2f1;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <h1>Raazia's Portfolio</h1>
+            <ul>
+                <li><a href="#about">Who Am I</a></li>
+                <li><a href="#why">Why BME</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#vision">Future Project</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section 1: Who Am I -->
+    <section id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <h2>Hello, I'm Raazia</h2>
+                    <p>
+                        I am a biomedical engineering student with a strong interest in how nature-inspired ideas and natural laws lead to innovative medical technologies. I find it fascinating how principles from biology, physics, and chemistry are applied to create solutions that improve healthcare. 
+                    </p>
+                    <p>
+                        This field allows me to combine my curiosity about nature with engineering to contribute to meaningful advancements in medicine.
+                    </p>
+                </div>
+                <div class="col">
+                    <!-- IMPORTANT: Put your photo in an 'images' folder and name it profile.jpg -->
+                    <img src="images/profile.jpg" alt="Photo of Raazia" onerror="this.src='https://placehold.co/600x400?text=Place+Profile+Pic+Here'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Why Biomedical Engineering -->
+    <section id="why">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <!-- IMPORTANT: Put a brain/science photo in 'images' folder and name it brain.jpg -->
+                    <img src="images\brain.jpg.avif" alt="Human Brain Structure" onerror="this.src='https://placehold.co/600x400?text=Place+Brain+Pic+Here'">
+                </div>
+                <div class="col">
+                    <h2>Why I Chose This Field</h2>
+                    <p>
+                        I chose biomedical engineering because I am in awe of how the human brain works. To me, the brain is like a highly complex machine, capable of processing, learning, and adapting in ways that are still being discovered.
+                    </p>
+                    <p>
+                        What intrigues me most is how far we can go by integrating technology with this natural system—whether through neural interfaces, medical imaging, or assistive devices. Biomedical engineering gives me the opportunity to explore this intersection of biology and technology.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Interests -->
+    <section id="interests">
+        <div class="container">
+            <h2>Fascinating Aspects</h2>
+            <p>What fascinates me most about biomedical engineering is that it is an emerging field with vast potential to improve human health. I am especially intrigued by the integration of technology within neurological systems.</p>
+            
+            <div class="card-grid">
+                <!-- Interest 1 -->
+                <div class="card">
+                    <h3>Neuroengineering</h3>
+                    <p>Understanding and enhancing brain function through technology.</p>
+                    <a href="https://en.wikipedia.org/wiki/Neural_engineering" target="_blank">Read more &rarr;</a>
+                </div>
+
+                <!-- Interest 2 -->
+                <div class="card">
+                    <h3>Medical Imaging</h3>
+                    <p>Using physics to see inside the human body without surgery.</p>
+                    <a href="https://en.wikipedia.org/wiki/Medical_imaging" target="_blank">Read more &rarr;</a>
+                </div>
+
+                <!-- Interest 3 -->
+                <div class="card">
+                    <h3>Assistive Devices</h3>
+                    <p>Building tools that help restore human capabilities.</p>
+                    <a href="https://en.wikipedia.org/wiki/Assistive_technology" target="_blank">Read more &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: My Project Goal -->
+    <section id="vision">
+        <div class="container">
+            <div class="project-box">
+                <div class="row">
+                    <div class="col">
+                        <h2>What I Plan to Build</h2>
+                        <h3>Wearable Neurological Activity Monitor</h3>
+                        <p>
+                            By the end of my biomedical engineering degree, I aim to build a wearable device designed to support individuals with ADD and ADHD. 
+                        </p>
+                        <p>
+                            The device would monitor specific brain activity patterns related to attention and focus, using non-invasive and safe sensing technologies. My goal is to make it low-cost, comfortable, and easy to use so that it is accessible to people of all ages.
+                        </p>
+                        <p>
+                            By providing real-time feedback or gentle alerts, the device could help users recognize lapses in focus and gradually improve their concentration in daily tasks.
+                        </p>
+                    </div>
+                    <div class="col">
+                        <!-- IMPORTANT: Put a project sketch/device photo in 'images' folder and name it project.jpg -->
+                        <img src="images/project.jpg" alt="Wearable Device Sketch" onerror="this.src='https://placehold.co/600x400?text=Place+Project+Pic+Here'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Raazia's Portfolio. Created for Biomedical Engineering Assignment.</p>
+    </footer>
+
+</body>
+</html>
+</body>
+</html>
